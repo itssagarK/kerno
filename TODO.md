@@ -1744,7 +1744,7 @@ This is the **exact order** to write code for maximum momentum:
 
 ```
  1. go.mod + main.go + Makefile                        ← 30 min
- 2. version.go (--version flag)                         ← 15 min  
+ 2. version.go (--version flag)                         ← 15 min
  3. vmlinux.h generation                                ← 15 min
  4. kerno.h (shared event structs)                      ← 30 min
  5. syscall_latency.c (simplest BPF program)            ← 2 hrs
