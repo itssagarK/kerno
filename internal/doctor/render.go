@@ -84,7 +84,7 @@ func (r *PrettyRenderer) Render(w io.Writer, report *Report) error {
 // renderDegradation surfaces eBPF-load failures as a single visible
 // panel directly under the header. Without this they show up only as
 // scattered WARN log lines on stderr — a poor signal for "your report
-// is missing data and here is exactly how to fix it".
+// is missing data, and here is exactly how to fix it".
 func (r *PrettyRenderer) renderDegradation(w io.Writer, report *Report, p palette) {
 	if len(report.LoadFailures) == 0 {
 		return
